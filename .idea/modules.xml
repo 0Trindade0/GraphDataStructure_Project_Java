@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ProjetoGrafos.iml" filepath="$PROJECT_DIR$/ProjetoGrafos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/testeTela/testeTela.iml" filepath="$PROJECT_DIR$/testeTela/testeTela.iml" />
+      <module fileurl="file://$PROJECT_DIR$/testeTelaGraphX/testeTelaGraphX.iml" filepath="$PROJECT_DIR$/testeTelaGraphX/testeTelaGraphX.iml" />
+    </modules>
+  </component>
+</project>

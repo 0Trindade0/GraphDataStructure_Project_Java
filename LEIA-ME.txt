@@ -1,0 +1,5 @@
+//TODO: ATIVIDADE PRÁTICA 2 - SISTEMA DE CACHE SQL UTILIZANDO TABELA HASH
+//        PARTICIPANTE:	Adriam Silva de Jesus | HT3054314
+//
+//TODO Link para o vídeo: https://youtu.be/dg8u_NbMjMM
+//     Para a opção de importação do menu, utilizar o arquivo "dataset_licitacoes.csv" disponível no arquivo compactado do projeto.
